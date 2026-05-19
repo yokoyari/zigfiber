@@ -1,0 +1,11 @@
+.{
+    .name = "zigfiber",
+    .version = "1.0.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "README.md",
+        "LICENSE",
+    },
+}

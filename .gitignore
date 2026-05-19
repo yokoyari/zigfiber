@@ -1,0 +1,7 @@
+# Zig compilation products
+.zig-cache/
+zig-out/
+
+# OS-specific files
+.DS_Store
+*.log
